@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="WeatherStationApp.AddInstrumentForm">
+    <Position X="11" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AkAAAAAQACQgABAACACAAAADAAQIAAAIAAgQQAAAAAg=</HashCode>
+      <FileName>AddInstrumentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.AddStationForm">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAgAACQAABAAiCCAAAACAAAIAAAIAAAAQCAAIAA=</HashCode>
+      <FileName>AddStationForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.AddUserForm">
+    <Position X="19.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAACACQgBAAAAACIIAACAEAYAIAIAhAwQAAAAAA=</HashCode>
+      <FileName>AddUserForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.AdminForm">
+    <Position X="14.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAABCAAAAAAAACAAAACAAABAAIIAAAAAAAEAAA=</HashCode>
+      <FileName>AdminForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.EditInstrumentForm">
+    <Position X="12.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AkAAAAAQACQgABAACACAAAADAAQIAAAIAAgYQAAAAAg=</HashCode>
+      <FileName>EditInstrumentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.EditUserForm">
+    <Position X="21.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAACACQgBAAAAACIIAACAEAYAIAIAhA4QAAEAAA=</HashCode>
+      <FileName>EditUserForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.LoginForm">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAACAAAAAAAACAAAACAEAACAAIAhAAAABAAAA=</HashCode>
+      <FileName>LoginForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.MainForm">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEIAAABCAQABABAEDEAAgCAAAAAgQJAAAgCAACBAA=</HashCode>
+      <FileName>MainForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.ManageInstrumentsForm">
+    <Position X="9.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEACAIBKAAABAAAASAAAACIEADAIQIAAAgBAAAAMA=</HashCode>
+      <FileName>ManageInstrumentsForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.ManageUsersForm">
+    <Position X="18" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAJACAAAhQAAASAAAACAAABAISYAAIEAAAAAAA=</HashCode>
+      <FileName>ManageUsersForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PasswordHasher">
+    <Position X="14.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAEAAAAgAACAAIAAAAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>PasswordHasher.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SensorSimulator">
+    <Position X="23.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IQhAAAAAAyFgkAgAQKIKAAQALICgBAAYKAoQYmAAAxA=</HashCode>
+      <FileName>SensorSimulator.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="RangeSettings">
+    <Position X="25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAFAAEmUAQAACJAAI5AAECAIAAAQAAgCAAQAAAIA=</HashCode>
+      <FileName>SensorSimulator.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.SensorSimulatorForm">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>MACAQAAgAGAAUBIgAYDEIoKCAAJASAAYgQCYCkCAQAA=</HashCode>
+      <FileName>SensorSimulatorForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.StationDataForm">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AJAIAEYAAKQAIVACAQCgAQxSAABQAISJABAAAASAIAE=</HashCode>
+      <FileName>StationDataForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WeatherStationApp.User">
+    <Position X="16.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAQAgAAAAAAAEAAAAAABAAA=</HashCode>
+      <FileName>User.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="WeatherStationApp.UserPermissions">
+    <Position X="16.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAAAAAQAABAAAQAgAAEAAAAhAAAAAAkAAAA=</HashCode>
+      <FileName>User.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

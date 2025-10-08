@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|c:\\users\\serega\\desktop\\\u0442\u0440\u0437\u0431\u0434\\\u043A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\windowsformsapp1\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\sensorsimulatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:sensorsimulatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\edituserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:edituserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\manageusersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:manageusersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\editinstrumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:editinstrumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\addinstrumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:addinstrumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\manageinstrumentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:manageinstrumentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\stationdataform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:stationdataform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B78E1C-A60A-4924-90A6-3674562DCB5A}|WindowsFormsApp1.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAACDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T06:08:17.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SensorSimulatorForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\SensorSimulatorForm.cs",
+              "RelativeDocumentMoniker": "SensorSimulatorForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\SensorSimulatorForm.cs",
+              "RelativeToolTip": "SensorSimulatorForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:29:02.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditUserForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\EditUserForm.cs",
+              "RelativeDocumentMoniker": "EditUserForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\EditUserForm.cs",
+              "RelativeToolTip": "EditUserForm.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAkwFkAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:28:20.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddUserForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\AddUserForm.cs",
+              "RelativeDocumentMoniker": "AddUserForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\AddUserForm.cs",
+              "RelativeToolTip": "AddUserForm.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAkwE0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:27:35.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManageUsersForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\ManageUsersForm.cs",
+              "RelativeDocumentMoniker": "ManageUsersForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\ManageUsersForm.cs",
+              "RelativeToolTip": "ManageUsersForm.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAuwGkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:26:55.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AdminForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\AdminForm.cs",
+              "RelativeToolTip": "AdminForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:25:59.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditInstrumentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\EditInstrumentForm.cs",
+              "RelativeDocumentMoniker": "EditInstrumentForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\EditInstrumentForm.cs",
+              "RelativeToolTip": "EditInstrumentForm.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAYwG8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:25:22.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddInstrumentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\AddInstrumentForm.cs",
+              "RelativeDocumentMoniker": "AddInstrumentForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\AddInstrumentForm.cs",
+              "RelativeToolTip": "AddInstrumentForm.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAYwGIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:24:50.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageInstrumentsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\ManageInstrumentsForm.cs",
+              "RelativeDocumentMoniker": "ManageInstrumentsForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\ManageInstrumentsForm.cs",
+              "RelativeToolTip": "ManageInstrumentsForm.cs",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAuwIoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:23:38.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StationDataForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\StationDataForm.cs",
+              "RelativeDocumentMoniker": "StationDataForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\StationDataForm.cs",
+              "RelativeToolTip": "StationDataForm.cs",
+              "ViewState": "AQIAACYBAAAAAAAAAAAkwFoBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:21:37.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Serega\\Desktop\\\u0422\u0420\u0417\u0411\u0414\\\u041A\u0443\u0440\u0441\u0430\u0447\\\u043C\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430\\WindowsFormsApp1\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AQIAAHcAAAAAAAAAAAAuwKkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:19:49.425Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
